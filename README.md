@@ -19,7 +19,7 @@ I'm building my foundation in Machine Learning, Statistics, and Python, and I pu
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge)
 ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-00A67E?style=for-the-badge)
-
+![NLP](https://img.shields.io/badge/NLP-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ## 📌 Featured Project
 - **[MediTruth-AI](https://github.com/Rajasekar22-ds/MediTruth-AI)**: one line on what it does and the tools used
 
