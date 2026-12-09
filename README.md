@@ -8,7 +8,7 @@ I'm building my foundation in Machine Learning, Statistics, and Python, and I pu
 
 ## 🔭 What I'm Working On
 - 📚 Daily practice in **Machine Learning, Statistics, and Python**
-- 🧠 Going deeper into **Deep Learning** and **Computer Vision**
+- 🧠 Going deeper into **Deep Learning** and **Computer Vision** and **TRANSFORMERS[NLP]**
 - 🚀 Building projects to apply what I learn
 
 ## 🛠️ Skills
